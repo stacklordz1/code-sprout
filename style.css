@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: black;
+  background-image: url(code.img.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+header {
+  font-weight: bold;
+  font-size: 3em;
+  text-shadow: 3px 3px 5px;
+  color: black;
+  cursor: pointer;
+}
+
+#logoImage {
+  text-shadow: none;
+}
+
+.nav-bar {
+  padding: 24px 34px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-contents {
+  font-size: 2em;
+  text-decoration: none;
+}
+
+.nav-contents a {
+  text-decoration: none;
+  color: black;
+  margin: 10px;
+}
+
+.nav-contents a:hover {
+  color: hsl(240, 100%, 50%);
+  border-bottom: 4px solid;
+}
+
+.nav-contents a:active {
+  color: hsl(240, 100%, 60%);
+}
+
+p {
+  line-height: 1.3em;
+  text-align: center;
+  color: black;
+  margin-top: 70px;
+  font-weight: bold;
+  font-size: 32px;
+}
+
+button {
+  font-size: 1.5em;
+  font-weight: bold;
+  border: none;
+  background-color: orange;
+  border-radius: 5px;
+  padding: 10px;
+  transform: translate(610px, 90px);
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: hsl(240, 100%, 40%);
+}
+
+button:active {
+  background-color: hsl(240, 100%, 60%);
+}
